@@ -41,3 +41,6 @@ Indicators:
 - Live DNS lookups for SPF and DMARC records
 - A simple web page to paste headers and see the verdict
 - Attachment checks: file type, double extensions, macro warnings
+
+## License:
+Copyright (c) 2026 Pore Camara. All rights reserved. This code is shared publicly for portfolio and educational viewing. No permission is granted to copy, modify, or redistribute it without written consent from the author.
