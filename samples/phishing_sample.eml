@@ -1,0 +1,17 @@
+From: PayPal Support <alerts@paypa1-secure.example>
+Reply-To: help@account-verify.example
+To: victim@example.com
+Subject: Urgent: verify your account within 24 hours
+Authentication-Results: mx.example.com; spf=fail; dkim=fail; dmarc=fail
+Content-Type: text/plain; charset="utf-8"
+
+Dear customer,
+
+We detected unusual activity on your account. Your account will be suspended
+unless you verify your account within 24 hours.
+
+Click here to confirm your identity:
+https://paypa1-secure.example/login
+
+Thank you,
+PayPal Support

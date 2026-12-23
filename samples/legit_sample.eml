@@ -1,0 +1,13 @@
+From: Columbus State Community College <news@cscc.edu>
+To: student@example.com
+Subject: Spring semester registration is open
+Authentication-Results: mx.example.com; spf=pass; dkim=pass; dmarc=pass
+Content-Type: text/plain; charset="utf-8"
+
+Hello student,
+
+Registration for spring semester is now open. You can review course
+offerings and plan your schedule on the college website:
+https://www.cscc.edu/
+
+See you on campus.
